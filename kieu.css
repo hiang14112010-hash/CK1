@@ -125,3 +125,10 @@ label.dung .chu { font-weight: 700; } label.sai .chu { text-decoration: line-thr
 }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
 @media print { body { background: #fff; } .dongho, .phieu, .lui, .hang { display: none; } .phongthi { display: block; } }
+
+/* Công thức Toán: giới hạn, hàm nhiều công thức, bảng ghép nhóm */
+.lim { display: inline-flex; flex-direction: column; align-items: center; vertical-align: middle; line-height: 1.1; margin-right: 3px; white-space: nowrap; } .lim > span { font-size: .68em; }
+.he { display: inline-flex; flex-direction: column; gap: 4px; vertical-align: middle; padding-left: 14px; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 100' preserveAspectRatio='none'%3E%3Cpath d='M9 1Q5 1 5 10V40Q5 50 1 50Q5 50 5 60V90Q5 99 9 99' fill='none' stroke='%23221a52' stroke-width='1.6' vector-effect='non-scaling-stroke'/%3E%3C/svg%3E") 0 0 / 10px 100% no-repeat; }
+.khung { display: block; overflow-x: auto; margin: 10px 0; }
+.bang { border-collapse: collapse; font-size: .92em; } .bang th, .bang td { border: 1px solid var(--muc-nhat); padding: 4px 9px; text-align: center; white-space: nowrap; } .bang th { text-align: left; font-weight: 700; white-space: normal; min-width: 6em; }
+.lien { white-space: nowrap; }

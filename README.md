@@ -1,6 +1,6 @@
 # Ôn cuối kì 1 lớp 11
 
-Trang ôn Vật lí, Hoá học, Sinh học, Tiếng Anh, Lịch sử, Công nghệ 11: học theo mục, ôn lại câu sai theo lịch, thi thử 60 phút.
+Trang ôn Toán, Vật lí, Hoá học, Sinh học, Tiếng Anh, Lịch sử, Công nghệ 11: học theo mục, ôn lại câu sai theo lịch, thi thử 60 phút.
 
 Tiến độ lưu trong trình duyệt của từng máy, không gửi đi đâu.
 
