@@ -132,3 +132,8 @@ label.dung .chu { font-weight: 700; } label.sai .chu { text-decoration: line-thr
 .khung { display: block; overflow-x: auto; margin: 10px 0; }
 .bang { border-collapse: collapse; font-size: .92em; } .bang th, .bang td { border: 1px solid var(--muc-nhat); padding: 4px 9px; text-align: center; white-space: nowrap; } .bang th { text-align: left; font-weight: 700; white-space: normal; min-width: 6em; }
 .lien { white-space: nowrap; }
+
+/* Hộp hỏi, chân trang đầu */
+.hoilai { max-width: 420px; width: calc(100% - 32px); color: inherit; margin: auto; } .hoilai::backdrop { background: rgb(34 26 82 / .45); }
+.chan { margin-top: 28px; }
+.truocthi .hang + h2, .truocthi h1 + p { margin-top: 24px; } .truocthi textarea { margin-top: 8px; } #baochuyen { margin-top: 14px; }

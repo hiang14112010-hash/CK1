@@ -2,7 +2,7 @@
 
 Trang ôn Toán, Vật lí, Hoá học, Sinh học, Tiếng Anh, Lịch sử, Công nghệ 11: học theo mục, ôn lại câu sai theo lịch, thi thử 60 phút.
 
-Tiến độ lưu trong trình duyệt của từng máy, không gửi đi đâu.
+Mở trên GitHub Pages hoặc từ file: tiến độ lưu trong trình duyệt của từng máy. Mở trên Claude: tiến độ lưu riêng trong tài khoản Claude. Mang tiến độ qua lại bằng trang "Chuyển tiến độ" ở cuối trang đầu.
 
 ## Thêm môn mới
 
